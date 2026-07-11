@@ -33,16 +33,23 @@ pip install -r requirements.txt
 
 ## Usage
 
-Run the main script:
+### Run the CLI auditor
 
 ```powershell
 python model.py
 ```
 
-- If `ipywidgets` is installed and the script is opened in a notebook, it will present an interactive widget.
-- Otherwise, it will fallback to a terminal prompt.
+### Run the Streamlit app
 
-## Notes
+```powershell
+streamlit run streamlit_app.py
+```
+
+Then open the URL shown in the terminal, usually:
+
+- `http://localhost:8501`
+
+### Notes
 
 - The current repository is a minimal proof-of-concept auditor.
 - You can extend it with dashboarding, transcript ingestion, or a backend service.
