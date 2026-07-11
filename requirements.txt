@@ -17,6 +17,9 @@ transformers>=4.44.0
 speechrecognition>=3.8.1
 pydub>=0.25.1
 
+# Interactive Widgets
+ipywidgets>=8.0.0
+
 # Visualization & Dashboards
 matplotlib>=3.8.0
 plotly>=5.22.0
